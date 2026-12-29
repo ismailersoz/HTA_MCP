@@ -1,0 +1,10 @@
+# requirements.txt — for HTA_MCP v0.3, Python 3.12 or later
+mcp>=2.3,<3
+pandas
+numpy
+scipy
+lifelines
+openpyxl
+odfpy
+requests
+pypdf
